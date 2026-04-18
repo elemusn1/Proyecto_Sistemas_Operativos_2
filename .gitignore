@@ -1,0 +1,9 @@
+# Ignorar carpetas de datos de Docker
+db_data/
+
+# Ignorar archivos de configuración local
+.env
+
+# Ignorar carpetas de Python
+__pycache__/
+.venv/
